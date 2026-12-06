@@ -1,6 +1,8 @@
 # LANTERN DRIFT
 
 [![make.fun · best-space-exploration-game-20261204-1200](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![make.fun rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/3578689709-droid/lantern-drift/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![make.fun reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/3578689709-droid/lantern-drift/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
 
 Light is the only fuel. Fly a lantern-lit ship across a star map of nine named
 sites, scan each one, land the rover to mine its glowing ore, sell at Helios
